@@ -1,0 +1,11 @@
+name: Create release
+
+on:
+  push:
+    branches:
+      - master
+
+jobs:
+  release:
+    uses: jumbo-supermarkten/platform-workflows/.github/workflows/release.yaml@v3
+    secrets: inherit

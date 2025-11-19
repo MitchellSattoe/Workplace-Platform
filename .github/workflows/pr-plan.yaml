@@ -1,0 +1,13 @@
+name: Pull Request Terraform Plan
+
+on: pull_request
+
+jobs:
+  plan:
+    uses: jumbo-supermarkten/platform-workflows/.github/workflows/terraform-shared.yaml@v3
+    secrets: inherit
+    with:
+      command: plan
+      environment: dev
+      terraform-version: 1.5.7
+      working-directory: "examples"

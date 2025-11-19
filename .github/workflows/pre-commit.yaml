@@ -1,0 +1,10 @@
+name: Pre-Commit
+
+on:
+  pull_request:
+    branches:
+      - master
+
+jobs:
+  pre-commit:
+    uses: jumbo-supermarkten/platform-workflows/.github/workflows/terraform-pre-commit.yaml@v3

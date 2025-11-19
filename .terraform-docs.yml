@@ -1,0 +1,38 @@
+version: ">= 0.16.0, < 1.0.0"
+
+formatter: "markdown"
+
+content: |-
+  ## Usage
+  > [!NOTE]
+  > The `./..` source value in the examples below should be replaced with the [GitHub reference](https://developer.hashicorp.com/terraform/language/modules/sources#github) to this module when used in your code.
+  > You must use `github.com/jumbo-supermarkten/terraform-module-template.git?ref=<VERSION>` where `<VERSION>` must be replaced with the [latest version of the module](https://github.com/jumbo-supermarkten/terraform-module-template/tags).
+
+  ### Basic example
+  ```hcl
+  {{ include "examples/basic.tf" }}
+  ```
+
+  ### Full example
+  ```hcl
+  {{ include "examples/full.tf" }}
+  ```
+
+  {{ .Requirements }}
+
+
+  {{ .Providers }}
+
+
+  {{ .Inputs }}
+
+
+  {{ .Outputs }}
+
+output:
+  file: README.md
+  mode: inject
+  template: |-
+    <!-- BEGIN_TF_DOCS -->
+    {{ .Content }}
+    <!-- END_TF_DOCS -->
